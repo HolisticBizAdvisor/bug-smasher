@@ -1,0 +1,4 @@
+# bug-triage bot — tick every 2 min; fires a full Claude run only on
+# (a) >=20min elapsed OR (b) >=5 new bugs since last run, AND there is at
+# least one open bug. State + logs at /var/lib/bug-triage/.
+*/2 * * * * /usr/local/bin/bug-triage-tick.sh

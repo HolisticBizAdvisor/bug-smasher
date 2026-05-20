@@ -1,0 +1,8 @@
+{
+  "interval_seconds": 1200,
+  "burst_threshold": 5,
+  "last_full_run_ts": 0,
+  "last_full_run_iso": "",
+  "last_full_run_outcome": "",
+  "last_fire_reason": ""
+}
